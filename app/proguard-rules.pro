@@ -1,0 +1,2 @@
+-keep public class dev.xcameranoad.module.XCameraModule { *; }
+-dontwarn io.github.libxposed.api.**

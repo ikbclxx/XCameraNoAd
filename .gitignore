@@ -1,0 +1,29 @@
+# Gradle & IDE
+.gradle/
+.idea/
+.kotlin/
+*.iml
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local environment & signing secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Build artifacts & OS files
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.log
+.DS_Store
+Thumbs.db

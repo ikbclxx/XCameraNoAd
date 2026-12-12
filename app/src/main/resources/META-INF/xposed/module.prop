@@ -1,0 +1,10 @@
+id=XCameraNoAd
+name=今日水印相机 去广告
+version=v1.0.0
+versionCode=1
+author=XCameraNoAd
+description=今日水印相机 (com.xhey.xcamera) 去广告与界面净化模块。拦截冷/热开屏广告、开屏底部横幅、插屏广告、ToView、信息流广告、图标浮层广告、免广告激励提示与首页运营/VIP营销弹窗，保留主动激励视频能力。按方法签名动态匹配，支持 libxposed API 102 热重载。
+minApiVersion=102
+targetApiVersion=102
+staticScope=true
+autoHotReload=false

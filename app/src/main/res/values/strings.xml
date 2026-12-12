@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">今日水印相机 去广告</string>
+    <string name="module_description">拦截今日水印相机开屏广告、热启动广告、相册/保存插屏、ToView、信息流、悬浮图标广告、激励提示横幅及首页运营/VIP营销弹窗，支持 libxposed API 102 热重载。</string>
+</resources>
